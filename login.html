@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Login - R2 Packers and Movers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-truck"></i>
+                <span>R2 Packers & Movers</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enquiry.html">Enquiry</a></li>
+                <li><a href="login.html" class="active login-btn">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Hero -->
+    <section class="login-hero">
+        <div class="container">
+            <h1>Customer Portal</h1>
+            <p>Access your account to track moves and manage bookings</p>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <!-- Login Form -->
+                <div class="login-form-section">
+                    <div class="login-tabs">
+                        <button class="tab-btn active" onclick="showLoginTab('login')">Login</button>
+                        <button class="tab-btn" onclick="showLoginTab('register')">Register</button>
+                    </div>
+
+                    <!-- Login Tab -->
+                    <div id="loginTab" class="tab-content active">
+                        <h2>Welcome Back</h2>
+                        <form id="loginForm" class="auth-form">
+                            <div class="form-group">
+                                <label for="loginEmail">Email Address</label>
+                                <input type="email" id="loginEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="loginPassword">Password</label>
+                                <input type="password" id="loginPassword" name="password" required>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="remember">
+                                    <span class="checkmark"></span>
+                                    Remember me
+                                </label>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Login</span>
+                                <div class="truck-wheel">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Register Tab -->
+                    <div id="registerTab" class="tab-content">
+                        <h2>Create Account</h2>
+                        <form id="registerForm" class="auth-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="registerEmail">Email Address</label>
+                                <input type="email" id="registerEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="registerPhone">Phone Number</label>
+                                <input type="tel" id="registerPhone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="registerPassword">Password</label>
+                                <input type="password" id="registerPassword" name="password" required minlength="6">
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm Password</label>
+                                <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6">
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="#" class="terms-link">Terms & Conditions</a>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Create Account</span>
+                                <div class="truck-wheel">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="login-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Customer Benefits</h3>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check"></i> Track your move status</li>
+                            <li><i class="fas fa-check"></i> Manage bookings online</li>
+                            <li><i class="fas fa-check"></i> Access past invoices</li>
+                            <li><i class="fas fa-check"></i> Get priority support</li>
+                            <li><i class="fas fa-check"></i> Exclusive offers</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Need Help?</h3>
+                        <p>Don't have an account yet? Register now to access all customer features.</p>
+                        <div class="help-contact">
+                            <p><i class="fas fa-phone"></i> <strong>9311793207</strong></p>
+                            <p><i class="fas fa-envelope"></i> rs9942180@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Demo Account</h3>
+                        <p>For testing purposes:</p>
+                        <p><strong>Email:</strong> demo@r2packers.com</p>
+                        <p><strong>Password:</strong> demo123</p>
+                        <button class="btn btn-secondary" onclick="fillDemoCredentials()">Use Demo</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success/Error Messages -->
+    <div id="messageModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="messageTitle"></h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="messageText"></p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>R2 Packers & Movers</h3>
+                    <p>Your trusted partner for safe and reliable moving services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="enquiry.html">Get Quote</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 9311793207</p>
+                    <p><i class="fas fa-envelope"></i> rs9942180@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 R2 Packers & Movers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

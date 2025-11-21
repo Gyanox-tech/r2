@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry Form - R2 Packers and Movers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-truck"></i>
+                <span>R2 Packers & Movers</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enquiry.html" class="active">Enquiry</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Enquiry Hero -->
+    <section class="enquiry-hero">
+        <div class="container">
+            <h1>Get Free Quote</h1>
+            <p>Fill out the form below and we'll provide you with a customized moving quote</p>
+        </div>
+    </section>
+
+    <!-- Enquiry Form -->
+    <section class="enquiry-section">
+        <div class="container">
+            <div class="enquiry-container">
+                <div class="enquiry-form-section">
+                    <h2>Moving Details</h2>
+                    <form id="enquiryForm" class="enquiry-form">
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Moving Details -->
+                        <div class="form-section">
+                            <h3>Moving Details</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="moveType">Type of Move *</label>
+                                    <select id="moveType" name="moveType" required>
+                                        <option value="">Select Move Type</option>
+                                        <option value="residential">Residential</option>
+                                        <option value="office">Office/Commercial</option>
+                                        <option value="apartment">Apartment</option>
+                                        <option value="storage">Storage Only</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="moveDate">Preferred Move Date *</label>
+                                    <input type="date" id="moveDate" name="moveDate" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Addresses -->
+                        <div class="form-section">
+                            <h3>Addresses</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fromAddress">Moving From *</label>
+                                    <textarea id="fromAddress" name="fromAddress" rows="3" placeholder="Full address including city, state, pincode" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="toAddress">Moving To *</label>
+                                    <textarea id="toAddress" name="toAddress" rows="3" placeholder="Full address including city, state, pincode" required></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Services Required -->
+                        <div class="form-section">
+                            <h3>Services Required</h3>
+                            <div class="services-checkboxes">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="packing">
+                                    <span class="checkmark"></span>
+                                    Professional Packing
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="unpacking">
+                                    <span class="checkmark"></span>
+                                    Unpacking Services
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="loading">
+                                    <span class="checkmark"></span>
+                                    Loading & Unloading
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="transportation">
+                                    <span class="checkmark"></span>
+                                    Transportation
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="insurance">
+                                    <span class="checkmark"></span>
+                                    Insurance Coverage
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services" value="storage">
+                                    <span class="checkmark"></span>
+                                    Storage Solutions
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Additional Information -->
+                        <div class="form-section">
+                            <h3>Additional Information</h3>
+                            <div class="form-group">
+                                <label for="specialItems">Special Items (Piano, Safe, etc.)</label>
+                                <textarea id="specialItems" name="specialItems" rows="2" placeholder="List any special items that need special handling"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="additionalNotes">Additional Notes</label>
+                                <textarea id="additionalNotes" name="additionalNotes" rows="3" placeholder="Any additional information or special requirements"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Get Free Quote</span>
+                                <div class="truck-wheel">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                            </button>
+                            <p class="form-note">* Required fields. We'll contact you within 24 hours with your quote.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="enquiry-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Why Choose Us?</h3>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check"></i> Free, detailed quotes</li>
+                            <li><i class="fas fa-check"></i> Licensed and insured</li>
+                            <li><i class="fas fa-check"></i> Experienced professionals</li>
+                            <li><i class="fas fa-check"></i> Transparent pricing</li>
+                            <li><i class="fas fa-check"></i> 24/7 customer support</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Quick Contact</h3>
+                        <div class="quick-contact">
+                            <p><i class="fas fa-phone"></i> <strong>9311793207</strong></p>
+                            <p><i class="fas fa-envelope"></i> rs9942180@gmail.com</p>
+                            <p><i class="fas fa-clock"></i> Available 24/7</p>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Service Areas</h3>
+                        <p>We provide moving services across all locations including:</p>
+                        <ul class="service-areas">
+                            <li>Local moves</li>
+                            <li>Interstate moves</li>
+                            <li>International moves</li>
+                            <li>Office relocations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Enquiry Submitted Successfully!</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <i class="fas fa-check-circle success-icon"></i>
+                <p>Thank you for your enquiry. Our team will contact you within 24 hours with a detailed quote.</p>
+                <div class="enquiry-details">
+                    <h4>Your Enquiry Details:</h4>
+                    <p id="enquirySummary"></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>R2 Packers & Movers</h3>
+                    <p>Your trusted partner for safe and reliable moving services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="enquiry.html">Get Quote</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 9311793207</p>
+                    <p><i class="fas fa-envelope"></i> rs9942180@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 R2 Packers & Movers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
